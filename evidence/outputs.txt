@@ -1,0 +1,4 @@
+log_archive_bucket_arn = "arn:aws:s3:::oyd-exercise-4-1-logs-dev"
+log_archive_bucket_name = "oyd-exercise-4-1-logs-dev"
+user_events_table_arn = "arn:aws:dynamodb:us-west-2:061361823770:table/oyd-exercise-4-1-events-dev"
+user_events_table_name = "oyd-exercise-4-1-events-dev"
